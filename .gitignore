@@ -1,0 +1,70 @@
+# Environment secrets
+.env
+.env.*
+!.env.example
+.envrc
+.streamlit/secrets.toml
+.streamlit/secrets.*.toml
+secrets/
+.aws/
+credentials.json
+service-account*.json
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# IDE and editor files
+.vscode/
+.idea/
+.vs/
+
+# Operating system files
+.DS_Store
+._*
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Logs and temporary output
+*.log
+*.tmp
+*.temp
+tmp/
+temp/
+downloads/
+image_downloads/
+temp_images/
+*.zip
+
+# Build and distribution output
+build/
+dist/
+*.egg-info/
+.eggs/
+.wheels/
+
+# Test and type-checker caches
+.tox/
+.nox/
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+
+# Local Streamlit settings
+.streamlit/config.local.toml
